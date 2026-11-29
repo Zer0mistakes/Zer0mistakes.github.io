@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="ru" data-static-demo>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Future's Barbers — Барбершоп в Казани на Горького, 2</title>
+  <meta name="description" content="Future's Barbers — мужской барбершоп в центре Казани (ул. Горького, 2). Стрижки, борода, биозавивка и уход. Рейтинг 5.0 по 266 отзывам.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css?v=1">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#top" aria-label="Future's Barbers — на главную">
+        <img src="assets/logo.svg" alt="" width="38" height="38">
+        <span class="brand-lockup">
+          <strong id="brand-name">Future's Barbers</strong>
+          <small id="brand-sub">Казань · Горького, 2</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#configurator">Подбор</a>
+        <a href="#services">Прайс</a>
+        <a href="#gallery">Атмосфера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone-pill" id="header-phone" href="tel:+79934150939">+7 (993) 415-09-39</a>
+        <a class="btn btn-primary btn-sm" href="#booking">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img id="hero-img" src="assets/hero.webp" alt="Интерьер барбершопа Future's Barbers в Казани" width="1024" height="683">
+        <div class="wash" aria-hidden="true"></div>
+      </div>
+      <div class="frame hero-content">
+        <div class="hero-badges">
+          <span class="badge badge-accent">5.0 ★ · 266 отзывов</span>
+          <span class="badge" id="hero-status">Ежедневно · 11:00–22:00</span>
+        </div>
+        <h1 id="hero-title">Точные стрижки и борода <span id="hero-accent">на Горького, 2</span></h1>
+        <p class="hero-desc" id="hero-desc">Мужской барбершоп в центре Казани. Классика, фейд, оформление бороды, биозавивка и СПА-уход.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#configurator">Подобрать комплекс</a>
+          <a class="btn btn-ghost" href="#services">Смотреть прайс</a>
+        </div>
+        <div class="facts-strip" id="facts-strip"></div>
+      </div>
+    </section>
+
+    <section class="ritual" aria-label="Как проходит визит">
+      <div class="frame">
+        <div class="ritual-grid">
+          <div class="ritual-step">
+            <span class="mono">01</span>
+            <strong>Консультация</strong>
+            <p>Смотрим рост волос, форму головы и обсуждаем желаемый результат без шаблонов.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="mono">02</span>
+            <strong>Стрижка и фейд</strong>
+            <p>Работаем ножницами и машинкой с чистыми переходами и вниманием к деталям.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="mono">03</span>
+            <strong>Борода и уход</strong>
+            <p>Распаривание, чёткий контур, уход за кожей и при желании массаж головы.</p>
+          </div>
+          <div class="ritual-step">
+            <span class="mono">04</span>
+            <strong>Стайлинг</strong>
+            <p>Финишная укладка и рекомендации, как легко повторять форму дома.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="configurator" id="configurator">
+      <div class="frame">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Онлайн-подборщик</span>
+            <h2>Конструктор визита</h2>
+          </div>
+          <p class="section-note">Выберите формат и уровень мастера — сразу увидите ориентировочную стоимость и длительность.</p>
+        </div>
+
+        <div class="config-box">
+          <div class="config-controls">
+            <div class="control-block">
+              <span class="control-label">1. Что делаем</span>
+              <div class="chip-grid" id="cfg-formats">
+                <button type="button" class="chip active" data-format="haircut" data-base="1600" data-mins="60" data-service-id="mens-haircut">Мужская стрижка</button>
+                <button type="button" class="chip" data-format="beard" data-base="800" data-mins="35" data-service-id="beard-trim">Оформление бороды</button>
+                <button type="button" class="chip" data-format="combo" data-base="2400" data-mins="90" data-service-id="hair-and-beard">Стрижка + борода</button>
+                <button type="button" class="chip" data-format="allin" data-base="2400" data-mins="90" data-service-id="all-in">Комплекс All In</button>
+                <button type="button" class="chip" data-format="family" data-base="2400" data-mins="90" data-service-id="father-and-son">Отец и сын</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">2. Категория мастера</span>
+              <div class="tier-switch" id="cfg-tiers">
+                <button type="button" class="tier-btn active" data-mult="0">
+                  <strong>Барбер</strong>
+                  <small>Базовый прайс</small>
+                </button>
+                <button type="button" class="tier-btn" data-mult="400">
+                  <strong>Топ-барбер</strong>
+                  <small>+400 ₽ к визиту</small>
+                </button>
+                <button type="button" class="tier-btn" data-mult="800">
+                  <strong>Бренд-барбер</strong>
+                  <small>+800 ₽ к визиту</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <span class="control-label">3. Дополнительно к визиту</span>
+              <div class="chip-grid" id="cfg-extras">
+                <button type="button" class="chip" data-extra="700" data-extra-mins="20" data-extra-id="gray-camo">Камуфляж седины (+700 ₽)</button>
+                <button type="button" class="chip" data-extra="600" data-extra-mins="15" data-extra-id="brows-wax">Брови / ваксинг (+600 ₽)</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="config-result">
+            <span class="eyebrow">Предварительный расчёт</span>
+            <div class="result-price" id="cfg-price">от 1 600 ₽</div>
+            <div class="result-meta">
+              <span id="cfg-duration">~60 мин</span>
+              <span>·</span>
+              <span id="cfg-summary-text">Мужская стрижка · Барбер</span>
+            </div>
+            <p class="result-hint">Точное время и свободные окна у выбранного мастера подтвердим в WhatsApp или Telegram за пару минут.</p>
+            <button type="button" class="btn btn-primary btn-full" id="cfg-add-btn">Выбрать и перейти к записи</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="showreel" aria-label="Атмосфера и детали">
+      <div class="frame">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Внутри салона</span>
+            <h2>Люди, инструмент и детали</h2>
+          </div>
+        </div>
+        <div class="showreel-grid">
+          <figure class="show-card">
+            <img src="assets/show-1.webp" alt="Мастер барбершопа Future's Barbers с машинками" width="683" height="1024" loading="lazy">
+            <figcaption>Мастера с опытом и живым вкусом</figcaption>
+          </figure>
+          <figure class="show-card">
+            <img src="assets/show-2.webp" alt="Оформление бороды машинкой в Future's Barbers" width="683" height="1024" loading="lazy">
+            <figcaption>Чёткие контуры бороды и уход</figcaption>
+          </figure>
+          <figure class="show-card">
+            <img src="assets/show-3.webp" alt="Профессиональные парикмахерские ножницы" width="683" height="1024" loading="lazy">
+            <figcaption>Стерильный инструмент под каждую задачу</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="frame">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Прайс-лист</span>
+            <h2>Услуги и запись</h2>
+          </div>
+          <p class="section-note" id="about-text"></p>
+        </div>
+
+        <div class="filters" id="service-filters"></div>
+
+        <div class="catalog-layout">
+          <div class="catalog-col" id="services-list"></div>
+
+          <aside class="summary" id="booking">
+            <div class="summary-head">
+              <span class="eyebrow">Ваша запись</span>
+              <h3>Выбранные услуги</h3>
+            </div>
+            <div class="selected-list" id="selected-list">
+              <p class="empty-note">Нажмите на услуги слева или выберите готовый вариант в конструкторе выше.</p>
+            </div>
+            <div class="summary-total">
+              <span>Итого ориентировочно</span>
+              <strong id="total-price">0 ₽</strong>
+            </div>
+
+            <form class="booking-form" id="booking-form">
+              <label>
+                <span>Ваше имя</span>
+                <input type="text" id="client-name" placeholder="Например, Тимур" autocomplete="name">
+              </label>
+              <label>
+                <span>Удобный день и время</span>
+                <input type="text" id="client-time" placeholder="Например, завтра к 18:00">
+              </label>
+              <label>
+                <span>Комментарий (необязательно)</span>
+                <textarea id="client-note" rows="2" placeholder="Пожелания по мастеру или стрижке"></textarea>
+              </label>
+              <div class="channel-buttons" id="channel-buttons"></div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="frame">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Фотогалерея</span>
+            <h2>Пространство на Горького, 2</h2>
+          </div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="frame">
+        <div class="section-head head-light">
+          <div>
+            <span class="eyebrow">Репутация · 5.0 ★</span>
+            <h2>Отзывы гостей с карт</h2>
+          </div>
+          <a class="map-link" href="https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/reviews/" target="_blank" rel="noopener noreferrer">Все 266 отзывов на Яндекс Картах →</a>
+        </div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <section class="contacts-section" id="contacts">
+      <div class="frame contacts-grid">
+        <div class="contact-main">
+          <span class="eyebrow">Контакты и адрес</span>
+          <h2>Ждём вас в центре Казани</h2>
+          <p class="contact-lead" id="contact-area">ул. Горького, 2, Казань · Вахитовский район</p>
+          <div class="contact-rows">
+            <div class="contact-row">
+              <span>График работы</span>
+              <strong id="contact-schedule">Ежедневно 11:00–22:00</strong>
+            </div>
+            <div class="contact-row">
+              <span>Телефон</span>
+              <a id="contact-phone" href="tel:+79934150939"><strong>+7 (993) 415-09-39</strong></a>
+            </div>
+            <div class="contact-row">
+              <span>Координаты</span>
+              <strong class="mono">55.794118, 49.125745</strong>
+            </div>
+          </div>
+          <div class="contact-cta" id="contact-channels"></div>
+        </div>
+        <div class="contact-card">
+          <span class="eyebrow">Как добраться</span>
+          <h3>ул. Горького, 2</h3>
+          <p>Недалеко от центра и станции метро «Площадь Тукая». Удобно заехать днём или после работы до 22:00.</p>
+          <a class="btn btn-primary" href="https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <div>
+        <strong id="footer-brand">Future's Barbers</strong>
+        <span class="footer-meta" id="footer-meta">Казань, ул. Горького, 2 · Ежедневно 11:00–22:00</span>
+      </div>
+      <div class="footer-links">
+        <a href="#login-dialog" data-open-login>Кабинет владельца</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" id="mobile-dock" hidden>
+    <div class="dock-info">
+      <small id="dock-count">0 услуг</small>
+      <strong id="dock-price">0 ₽</strong>
+    </div>
+    <a class="btn btn-primary btn-sm" href="#booking">Оформить запись</a>
+  </div>
+
+  <dialog id="login-dialog" class="login-dialog">
+    <div class="dialog-head">
+      <strong>Вход в кабинет</strong>
+      <button type="button" class="dialog-close" data-close-login aria-label="Закрыть">×</button>
+    </div>
+    <form id="login-form">
+      <label>
+        <span>Номер телефона</span>
+        <input type="tel" name="phone" required placeholder="+7 993 415-09-39" autocomplete="tel">
+      </label>
+      <button type="submit" class="btn btn-primary btn-full">Продолжить</button>
+      <p id="login-status" class="note" role="status"></p>
+    </form>
+    <p class="note"><a class="under" href="admin/index.html">Демо кабинета</a> · Правки сохраняются в этом браузере.</p>
+  </dialog>
+
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+function phoneDigits(value) {
+  const digits = value.replace(/\D/g, '');
+  const hasPrefix = /^\s*\+7/.test(value) || (digits.length !== 10 && /^[78]/.test(digits));
+  return (hasPrefix ? digits.slice(1) : digits).slice(0, 10);
+}
+
+function bindPhone(input) {
+  const format = () => {
+    const digits = phoneDigits(input.value);
+    const parts = [digits.slice(0, 3), digits.slice(3, 6), digits.slice(6, 8), digits.slice(8, 10)];
+    input.value = '+7' + (digits ? ' ' + parts.filter(Boolean).join(' ') : '');
+    input.setCustomValidity(digits.length === 10 ? '' : 'Введите 10 цифр номера после +7.');
+  };
+  input.addEventListener('focus', () => { if (!input.value) format(); });
+  input.addEventListener('beforeinput', event => {
+    if (input.value === '+7' && input.selectionStart === input.value.length && /^[+78]$/.test(event.data ?? '')) {
+      event.preventDefault();
+    }
+  });
+  input.addEventListener('paste', event => {
+    if (!event.clipboardData) return;
+    const value = event.clipboardData.getData('text');
+    if (input.value === '+7' || input.selectionStart === 0 && input.selectionEnd === input.value.length) {
+      event.preventDefault();
+      input.value = value;
+      format();
+    }
+  });
+  input.addEventListener('input', () => {
+    if (input.value) format();
+    else input.setCustomValidity('');
+  });
+  input.addEventListener('blur', () => {
+    if (!phoneDigits(input.value)) {
+      input.value = '';
+      input.setCustomValidity('');
+    }
+  });
+  if (input.value) format();
+  return format;
+}
+
+
+const form = document.querySelector('#login');
+const notice = document.querySelector('#message');
+const submit = form.querySelector('button');
+const dialog = document.querySelector('#login-dialog');
+const entry = document.querySelector('[data-open-login]');
+const staticDemo = document.documentElement.hasAttribute('data-static-demo');
+let masterMode = null;
+let masterSession = false;
+let pending;
+form.elements.phone.value = sessionStorage.getItem('customer-phone') || '';
+bindPhone(form.elements.phone);
+
+function updateEntry() {
+  const phone = sessionStorage.getItem('customer-phone');
+  entry.textContent = masterSession ? 'Личный кабинет' : phone || 'Войти';
+  entry.href = masterSession ? '/admin/' : staticDemo ? '#login-dialog' : '/login/';
+  entry.title = !masterSession && phone ? 'Изменить номер телефона' : '';
+  if (masterSession) entry.removeAttribute('aria-haspopup');
+  else entry.setAttribute('aria-haspopup', 'dialog');
+}
+
+async function refreshSession() {
+  if (staticDemo) return;
+  try {
+    const response = await fetch('/api/session');
+    masterSession = response.ok && (await response.json()).master === true;
+  } catch {
+    masterSession = false;
+  }
+  updateEntry();
+}
+
+async function submitLogin(signal) {
+  if (staticDemo) {
+    const phone = '7' + phoneDigits(form.elements.phone.value);
+    if (!/^7\d{10}$/.test(phone)) throw new Error('Введите номер телефона с кодом страны.');
+    return { role: 'customer', phone };
+  }
+  const response = await fetch('/api/' + (masterMode || 'identify'), {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.fromEntries(new FormData(form))),
+    signal,
+  });
+  const result = await response.json();
+  if (!response.ok) throw new Error(result.error);
+  return result;
+}
+
+function setMasterMode(mode) {
+  masterMode = mode;
+  const activation = mode === 'activate';
+  const password = form.elements.password;
+  const key = form.elements.invite;
+  password.parentElement.hidden = !mode;
+  password.disabled = !mode;
+  password.required = Boolean(mode);
+  password.autocomplete = activation ? 'new-password' : 'current-password';
+  key.parentElement.hidden = !activation;
+  key.disabled = !activation;
+  key.required = activation;
+  form.elements.phone.readOnly = Boolean(mode);
+  document.querySelector('#login-back').hidden = !mode;
+  document.querySelector('#login-title').textContent = activation ? 'Активация кабинета' : mode ? 'Вход мастера' : 'Войти';
+  document.querySelector('#login-help').textContent = activation
+    ? 'Введите одноразовый ключ и придумайте пароль от 7 символов.'
+    : mode ? 'Введите пароль от кабинета мастера.'
+      : 'Введите телефон. Он подставится в заявку, чтобы мастер мог с вами связаться.';
+  submit.textContent = activation ? 'Активировать и войти' : mode ? 'Войти' : 'Продолжить';
+  if (!mode) {
+    key.value = '';
+    password.value = '';
+  }
+}
+
+if (typeof dialog?.showModal === 'function') {
+  updateEntry();
+  refreshSession();
+  window.addEventListener('pageshow', (event) => { if (event.persisted) refreshSession(); });
+  window.addEventListener('customer-phone-updated', updateEntry);
+  entry.addEventListener('click', (event) => {
+    if (masterSession || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    dialog.showModal();
+    form.elements.phone.focus();
+  });
+  document.querySelector('#close-login').addEventListener('click', () => dialog.close());
+  document.querySelector('#login-back').addEventListener('click', () => {
+    pending?.abort();
+    setMasterMode(null);
+    notice.textContent = '';
+    form.elements.phone.focus();
+  });
+  dialog.addEventListener('close', () => {
+    pending?.abort();
+    setMasterMode(null);
+    notice.textContent = '';
+  });
+}
+
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const request = new AbortController();
+  pending = request;
+  submit.disabled = true;
+  notice.textContent = '';
+  try {
+    const result = await submitLogin(request.signal);
+    if (masterMode) {
+      sessionStorage.removeItem('master-login');
+      location.assign('/admin/');
+    } else if (result.role === 'master' && dialog?.open) {
+      setMasterMode(result.activate ? 'activate' : 'login');
+      form.elements[result.activate ? 'invite' : 'password'].focus();
+    } else if (result.role === 'master') {
+      sessionStorage.setItem('master-login', JSON.stringify({ phone: result.phone, activate: result.activate }));
+      location.assign('/admin/');
+    } else {
+      sessionStorage.setItem('customer-phone', '+' + result.phone);
+      sessionStorage.removeItem('master-login');
+      if (dialog?.open) {
+        window.dispatchEvent(new Event('customer-phone-updated'));
+        dialog.close();
+        location.hash = '#booking';
+      } else {
+        location.assign('/#booking');
+      }
+    }
+  } catch (error) {
+    if (error.name === 'AbortError') return;
+    notice.textContent = error instanceof SyntaxError ? 'Вход временно недоступен. Попробуйте позже.' : error.message;
+  } finally {
+    if (pending === request) {
+      pending = null;
+      submit.disabled = false;
+    }
+  }
+});
+
+});
+</script>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+const DEFAULT_CONFIG = {
+  name: "Future's Barbers",
+  profession: "Барбершоп в центре Казани",
+  status: "Ежедневно · 11:00–22:00",
+  area: "ул. Горького, 2, Казань",
+  schedule: "Ежедневно 11:00–22:00",
+  phone: "+7 (993) 415-09-39",
+  whatsapp: "79934176756",
+  telegram: "+79934150939",
+  max: "",
+  channels: {
+    whatsapp: true,
+    telegram: true,
+    max: false,
+  },
+  demo: false,
+  discountPercent: 0,
+  about:
+    "Future's Barbers — мужской барбершоп на ул. Горького, 2 в Вахитовском районе Казани. Работаем со всеми типами волос и бороды: от классики и точного фейда до биозавивки и комплексного ухода. Стерильный инструмент, консультация перед началом, кофе и спокойная атмосфера без лишней суеты.",
+  hero: {
+    title: "Точные стрижки и борода",
+    accent: "на Горького, 2",
+    description:
+      "Мужской барбершоп в центре Казани. Классика, фейд, оформление бороды, биозавивка и СПА-уход. Рейтинг 5.0 ★ по 266 отзывам на Яндекс Картах.",
+    image: "assets/hero.webp",
+    imageAlt: "Интерьер барбершопа Future's Barbers в Казани на улице Горького, 2",
+    imageSmall: "",
+  },
+  facts: [
+    { value: "5.0 ★", text: "Рейтинг на Яндекс Картах по 266 отзывам" },
+    { value: "11:00–22:00", text: "Работаем ежедневно без выходных" },
+    { value: "Горького, 2", text: "Центр Казани, Вахитовский район" },
+    { value: "60 мин", text: "Среднее время на стрижку с укладкой" },
+  ],
+  gallery: [
+    {
+      src: "assets/gal-1.webp",
+      alt: "Оформление бороды и укладка в Future's Barbers",
+    },
+    {
+      src: "assets/gal-2.webp",
+      alt: "Зона мойки и СПА-ухода за волосами",
+    },
+    {
+      src: "assets/gal-3.webp",
+      alt: "Лаунж-зона ожидания в Future's Barbers",
+    },
+    {
+      src: "assets/gal-4.webp",
+      alt: "Фирменный постер в интерьере Future's Barbers",
+    },
+  ],
+  reviews: [
+    {
+      name: "Булат Сираев",
+      task: "Мужская стрижка и уход",
+      quote:
+        "Отличный барбершоп. Хожу уже год, отличное качество услуг, всегда всё на высшем уровне. Идеально выполненные ровные стрижки, сделают любое ваше пожелание. Помимо самой стрижки также могут сделать массаж головы массажёрами, что тоже очень приятно.",
+      src: "",
+      source: "Яндекс Карты",
+      link: "https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/reviews/",
+    },
+    {
+      name: "Дамир Ахкиямов",
+      task: "Стрижка и борода",
+      quote:
+        "Лучший барбершоп! Атмосфера всегда на высоте, а самое главное — все мастера топ. Каждый знает своё дело, поэтому всегда ухожу довольным. Спасибо за стабильное качество!",
+      src: "",
+      source: "Яндекс Карты",
+      link: "https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/reviews/",
+    },
+    {
+      name: "Тимур Г.",
+      task: "Стрижка и подбор ухода",
+      quote:
+        "Удобно, что в самом центре на Горького. Всегда чисто, инструменты стерильные, перед стрижкой уточняют детали и подсказывают, как укладывать волосы дома.",
+      src: "",
+      source: "2ГИС / Яндекс Карты",
+      link: "https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/reviews/",
+    },
+    {
+      name: "Артур К.",
+      task: "Комплекс «Всё включено»",
+      quote:
+        "Спокойный интерьер, вкусный кофе и аккуратный переход без спешки. Хожу к одному мастеру уже несколько месяцев — результат стабильный каждый раз.",
+      src: "",
+      source: "Яндекс Карты",
+      link: "https://yandex.ru/maps/org/kazan-future-s-barbers/3642815855/reviews/",
+    },
+  ],
+  services: [
+    {
+      id: "mens-haircut",
+      title: "Мужская стрижка",
+      description: "Консультация по форме, стрижка ножницами и машинкой, мытьё головы и укладка стайлингом.",
+      section: "Стрижки и борода",
+      category: "Стрижка",
+      duration: "от",
+      price: 1600,
+      discountPercent: null,
+    },
+    {
+      id: "beard-trim",
+      title: "Оформление бороды и усов",
+      description: "Чёткий контур, выравнивание длины, распаривание и уход за кожей.",
+      section: "Стрижки и борода",
+      category: "Борода",
+      duration: "от",
+      price: 800,
+      discountPercent: null,
+    },
+    {
+      id: "hair-and-beard",
+      title: "Стрижка + борода",
+      description: "Полный образ за один визит: стрижка, моделирование бороды, мытьё и финишная укладка.",
+      section: "Комплексы",
+      category: "Комплекс",
+      duration: "от",
+      price: 2400,
+      discountPercent: null,
+    },
+    {
+      id: "all-in",
+      title: "Комплекс «Всё включено» (All In)",
+      description: "Стрижка, борода, уход за лицом или ваксинг, расслабляющий массаж головы.",
+      section: "Комплексы",
+      category: "Комплекс",
+      duration: "от",
+      price: 2400,
+      discountPercent: null,
+    },
+    {
+      id: "father-and-son",
+      title: "Отец и сын",
+      description: "Парная запись для двоих в удобное время. Итоговая цена зависит от категории мастера.",
+      section: "Комплексы",
+      category: "Комплекс",
+      duration: "от",
+      price: 2400,
+      discountPercent: null,
+    },
+    {
+      id: "gray-camo",
+      title: "Камуфляж седины",
+      description: "Естественное тонирование волос или бороды без резкого отрастания.",
+      section: "Уход и стиль",
+      category: "Уход",
+      duration: "от",
+      price: 700,
+      discountPercent: null,
+    },
+    {
+      id: "brows-wax",
+      title: "Коррекция бровей / ваксинг",
+      description: "Аккуратное оформление бровей, удаление нежелательных волос воском.",
+      section: "Уход и стиль",
+      category: "Уход",
+      duration: "от",
+      price: 600,
+      discountPercent: null,
+    },
+    {
+      id: "bio-perm",
+      title: "Биозавивка волос",
+      description: "Текстурные локоны и объём на несколько месяцев с подбором домашнего ухода.",
+      section: "Уход и стиль",
+      category: "Уход",
+      duration: "от",
+      price: 8000,
+      discountPercent: null,
+    },
+    {
+      id: "consult",
+      title: "Консультация по образу и уходу",
+      description: "Поможем подобрать форму стрижки, бороды и стайлинг под тип волос.",
+      section: "Уход и стиль",
+      category: "Уход",
+      duration: "",
+      price: 0,
+      discountPercent: null,
+    },
+  ],
+};
+
+function phoneDigits(value) {
+  const digits = value.replace(/\D/g, '');
+  const hasPrefix = /^\s*\+7/.test(value) || (digits.length !== 10 && /^[78]/.test(digits));
+  return (hasPrefix ? digits.slice(1) : digits).slice(0, 10);
+}
+
+function bindPhone(input) {
+  const format = () => {
+    const digits = phoneDigits(input.value);
+    const parts = [digits.slice(0, 3), digits.slice(3, 6), digits.slice(6, 8), digits.slice(8, 10)];
+    input.value = '+7' + (digits ? ' ' + parts.filter(Boolean).join(' ') : '');
+    input.setCustomValidity(digits.length === 10 ? '' : 'Введите 10 цифр номера после +7.');
+  };
+  input.addEventListener('focus', () => { if (!input.value) format(); });
+  input.addEventListener('beforeinput', event => {
+    if (input.value === '+7' && input.selectionStart === input.value.length && /^[+78]$/.test(event.data ?? '')) {
+      event.preventDefault();
+    }
+  });
+  input.addEventListener('paste', event => {
+    if (!event.clipboardData) return;
+    const value = event.clipboardData.getData('text');
+    if (input.value === '+7' || input.selectionStart === 0 && input.selectionEnd === input.value.length) {
+      event.preventDefault();
+      input.value = value;
+      format();
+    }
+  });
+  input.addEventListener('input', () => {
+    if (input.value) format();
+    else input.setCustomValidity('');
+  });
+  input.addEventListener('blur', () => {
+    if (!phoneDigits(input.value)) {
+      input.value = '';
+      input.setCustomValidity('');
+    }
+  });
+  if (input.value) format();
+  return format;
+}
+
+
+const key = 'kazan_future_s_barbers_demo_cfg_v1';
+
+function demoProfile() {
+  try {
+    const stored = localStorage.getItem(key);
+    if (stored) return JSON.parse(stored);
+  } catch {
+    // Use defaults when the browser blocks access to local storage.
+  }
+  return structuredClone(DEFAULT_CONFIG);
+}
+
+function saveDemoProfile(config) {
+  try {
+    localStorage.setItem(key, JSON.stringify(config));
+  } catch {
+    throw new Error('Браузер не смог сохранить настройки. Уменьшите размер фотографий или разрешите локальное хранилище.');
+  }
+}
+
+
+const staticDemo = document.documentElement.hasAttribute('data-static-demo');
+const find = (sel, root = document) => root.querySelector(sel);
+const fmtPrice = (n) => `${Number(n || 0).toLocaleString('ru-RU')} ₽`;
+
+let cfg = staticDemo ? demoProfile() : structuredClone(DEFAULT_CONFIG);
+const selectedIds = new Set();
+let activeSection = 'Все';
+
+// Scroll progress bar
+window.addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+  document.documentElement.style.setProperty('--scroll-progress', ratio.toFixed(4));
+}, { passive: true });
+
+function effectivePrice(service) {
+  const base = Number(service.price || 0);
+  if (base <= 0) return 0;
+  const pct = service.discountPercent != null ? service.discountPercent : (cfg.discountPercent || 0);
+  return Math.max(0, Math.round(base * (1 - pct / 100)));
+}
+
+function buildBookingMessage() {
+  const name = (find('#client-name')?.value || '').trim();
+  const time = (find('#client-time')?.value || '').trim();
+  const note = (find('#client-note')?.value || '').trim();
+  const picked = (cfg.services || []).filter((s) => selectedIds.has(s.id));
+
+  const lines = [`Здравствуйте! Хочу записаться в ${cfg.name}.`];
+  if (picked.length) {
+    lines.push('Услуги: ' + picked.map((s) => {
+      const p = effectivePrice(s);
+      return p > 0 ? `${s.title} (${s.duration ? s.duration + ' ' : ''}${fmtPrice(p)})` : s.title;
+    }).join(', '));
+  }
+  if (name) lines.push(`Имя: ${name}`);
+  if (time) lines.push(`Удобное время: ${time}`);
+  if (note) lines.push(`Комментарий: ${note}`);
+  return lines.join('\n');
+}
+
+function renderBookingChannels() {
+  const wrap = find('#channel-buttons');
+  const contactWrap = find('#contact-channels');
+  const msg = encodeURIComponent(buildBookingMessage());
+  const buttons = [];
+
+  if (cfg.channels?.whatsapp && cfg.whatsapp) {
+    const waNum = cfg.whatsapp.replace(/\D/g, '');
+    buttons.push({ label: 'Записаться в WhatsApp', href: `https://wa.me/${waNum}?text=${msg}`, primary: true });
+  }
+  if (cfg.channels?.telegram && cfg.telegram) {
+    const tg = cfg.telegram.startsWith('@') ? cfg.telegram.slice(1) : cfg.telegram;
+    buttons.push({ label: 'Написать в Telegram', href: `https://t.me/${tg}`, primary: !buttons.length });
+  }
+  buttons.push({ label: `Позвонить ${cfg.phone}`, href: `tel:${tel(cfg.phone)}`, primary: !buttons.length });
+
+  if (wrap) {
+    wrap.innerHTML = buttons.map((b) =>
+      `<a class="btn ${b.primary ? 'btn-primary' : 'btn-ghost'} btn-full" href="${b.href}" target="${b.href.startsWith('http') ? '_blank' : '_self'}" rel="noopener noreferrer">${b.label}</a>`
+    ).join('');
+  }
+  if (contactWrap) {
+    contactWrap.innerHTML = buttons.map((b) =>
+      `<a class="btn ${b.primary ? 'btn-primary' : 'btn-ghost'}" href="${b.href}" target="${b.href.startsWith('http') ? '_blank' : '_self'}" rel="noopener noreferrer">${b.label}</a>`
+    ).join('');
+  }
+}
+
+function renderSummary() {
+  const list = find('#selected-list');
+  const totalEl = find('#total-price');
+  const dock = find('#mobile-dock');
+  const dockCount = find('#dock-count');
+  const dockPrice = find('#dock-price');
+
+  const picked = (cfg.services || []).filter((s) => selectedIds.has(s.id));
+  const total = picked.reduce((sum, s) => sum + effectivePrice(s), 0);
+
+  if (list) {
+    if (!picked.length) {
+      list.innerHTML = '<p class="empty-note">Нажмите на услуги слева или выберите готовый вариант в конструкторе выше.</p>';
+    } else {
+      list.innerHTML = picked.map((s) => {
+        const p = effectivePrice(s);
+        return `<div class="selected-row">
+          <span>${s.title}</span>
+          <span><strong>${p > 0 ? (s.duration ? s.duration + ' ' : '') + fmtPrice(p) : 'Бесплатно'}</strong> <button type="button" data-remove="${s.id}" aria-label="Убрать">×</button></span>
+        </div>`;
+      }).join('');
+      list.querySelectorAll('[data-remove]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedIds.delete(btn.dataset.remove);
+          renderServices();
+          renderSummary();
+        });
+      });
+    }
+  }
+
+  if (totalEl) totalEl.textContent = total > 0 ? `от ${fmtPrice(total)}` : '0 ₽';
+  if (dockCount) dockCount.textContent = `${picked.length} усл.`;
+  if (dockPrice) dockPrice.textContent = total > 0 ? `от ${fmtPrice(total)}` : '0 ₽';
+  if (dock) {
+    const bookingEl = find('#booking');
+    const bookingRect = bookingEl ? bookingEl.getBoundingClientRect() : null;
+    const inView = bookingRect && bookingRect.top < window.innerHeight && bookingRect.bottom > 0;
+    dock.hidden = !(picked.length > 0 && !inView && window.innerWidth <= 960);
+  }
+  renderBookingChannels();
+}
+
+function renderServices() {
+  const filtersEl = find('#service-filters');
+  const listEl = find('#services-list');
+  const services = cfg.services || [];
+  const sections = ['Все', ...new Set(services.map((s) => s.section).filter(Boolean))];
+
+  if (filtersEl) {
+    filtersEl.innerHTML = sections.map((sec) =>
+      `<button type="button" class="filter-btn ${sec === activeSection ? 'active' : ''}" data-sec="${sec}">${sec}</button>`
+    ).join('');
+    filtersEl.querySelectorAll('[data-sec]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeSection = btn.dataset.sec;
+        renderServices();
+      });
+    });
+  }
+
+  if (listEl) {
+    const visible = activeSection === 'Все' ? services : services.filter((s) => s.section === activeSection);
+    listEl.innerHTML = visible.map((s) => {
+      const p = effectivePrice(s);
+      const isSel = selectedIds.has(s.id);
+      const priceStr = p > 0 ? `${s.duration ? s.duration + ' ' : ''}${fmtPrice(p)}` : 'По согласованию';
+      return `<article class="service-card ${isSel ? 'selected' : ''}" data-id="${s.id}" tabindex="0">
+        <div class="service-info">
+          <h3>${s.title}</h3>
+          <p>${s.description || ''}</p>
+        </div>
+        <div class="service-price-col">
+          <span class="service-price">${priceStr}</span>
+          <span class="service-toggle">${isSel ? '✓ В записи' : '+ Добавить'}</span>
+        </div>
+      </article>`;
+    }).join('');
+
+    listEl.querySelectorAll('.service-card').forEach((card) => {
+      const toggle = () => {
+        const id = card.dataset.id;
+        if (selectedIds.has(id)) selectedIds.delete(id);
+        else selectedIds.add(id);
+        renderServices();
+        renderSummary();
+      };
+      card.addEventListener('click', toggle);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+      });
+    });
+  }
+}
+
+function initConfigurator() {
+  const formatBtns = document.querySelectorAll('#cfg-formats .chip');
+  const tierBtns = document.querySelectorAll('#cfg-tiers .tier-btn');
+  const extraBtns = document.querySelectorAll('#cfg-extras .chip');
+  const addBtn = find('#cfg-add-btn');
+
+  const update = () => {
+    const activeFmt = find('#cfg-formats .chip.active');
+    const activeTier = find('#cfg-tiers .tier-btn.active');
+    const activeExtras = [...document.querySelectorAll('#cfg-extras .chip.active')];
+
+    const base = Number(activeFmt?.dataset.base || 1600);
+    const mins = Number(activeFmt?.dataset.mins || 60);
+    const mult = Number(activeTier?.dataset.mult || 0);
+    const extrasPrice = activeExtras.reduce((s, el) => s + Number(el.dataset.extra || 0), 0);
+    const extrasMins = activeExtras.reduce((s, el) => s + Number(el.dataset.extraMins || 0), 0);
+
+    const total = base + mult + extrasPrice;
+    const totalMins = mins + extrasMins;
+    const tierName = activeTier?.querySelector('strong')?.textContent || 'Барбер';
+    const fmtName = activeFmt?.textContent || 'Стрижка';
+
+    const priceEl = find('#cfg-price');
+    const durEl = find('#cfg-duration');
+    const sumEl = find('#cfg-summary-text');
+    if (priceEl) priceEl.textContent = `от ${fmtPrice(total)}`;
+    if (durEl) durEl.textContent = `~${totalMins} мин`;
+    if (sumEl) sumEl.textContent = `${fmtName} · ${tierName}`;
+  };
+
+  formatBtns.forEach((b) => b.addEventListener('click', () => {
+    formatBtns.forEach((x) => x.classList.remove('active'));
+    b.classList.add('active');
+    update();
+  }));
+  tierBtns.forEach((b) => b.addEventListener('click', () => {
+    tierBtns.forEach((x) => x.classList.remove('active'));
+    b.classList.add('active');
+    update();
+  }));
+  extraBtns.forEach((b) => b.addEventListener('click', () => {
+    b.classList.toggle('active');
+    update();
+  }));
+
+  if (addBtn) {
+    addBtn.addEventListener('click', () => {
+      const activeFmt = find('#cfg-formats .chip.active');
+      if (activeFmt?.dataset.serviceId) selectedIds.add(activeFmt.dataset.serviceId);
+      document.querySelectorAll('#cfg-extras .chip.active').forEach((el) => {
+        if (el.dataset.extraId) selectedIds.add(el.dataset.extraId);
+      });
+      renderServices();
+      renderSummary();
+      find('#booking')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+  update();
+}
+
+function renderAll() {
+  find('#brand-name').textContent = cfg.name;
+  find('#brand-sub').textContent = cfg.area;
+  find('#header-phone').textContent = cfg.phone;
+  find('#header-phone').href = `tel:${tel(cfg.phone)}`;
+  find('#hero-status').textContent = cfg.status;
+  find('#hero-title').innerHTML = `${cfg.hero.title} <span>${cfg.hero.accent || ''}</span>`;
+  find('#hero-desc').textContent = cfg.hero.description;
+  const heroImg = find('#hero-img');
+  if (heroImg && cfg.hero.image) {
+    heroImg.src = cfg.hero.image;
+    heroImg.alt = cfg.hero.imageAlt || cfg.name;
+  }
+  find('#about-text').textContent = cfg.about;
+  find('#contact-area').textContent = cfg.area;
+  find('#contact-schedule').textContent = cfg.schedule;
+  find('#contact-phone').href = `tel:${tel(cfg.phone)}`;
+  find('#contact-phone').innerHTML = `<strong>${cfg.phone}</strong>`;
+  find('#footer-brand').textContent = cfg.name;
+  find('#footer-meta').textContent = `${cfg.area} · ${cfg.schedule}`;
+
+  const factsEl = find('#facts-strip');
+  if (factsEl) {
+    factsEl.innerHTML = (cfg.facts || []).map((f) =>
+      `<div class="fact-item"><strong>${f.value}</strong><span>${f.text}</span></div>`
+    ).join('');
+  }
+
+  const galEl = find('#gallery-grid');
+  if (galEl) {
+    galEl.innerHTML = (cfg.gallery || []).map((g) =>
+      `<figure class="gallery-card"><img src="${g.src}" alt="${g.alt || ''}" width="683" height="1024" loading="lazy"><figcaption>${g.alt || ''}</figcaption></figure>`
+    ).join('');
+  }
+
+  const revEl = find('#reviews-grid');
+  if (revEl) {
+    revEl.innerHTML = (cfg.reviews || []).map((r) =>
+      `<article class="review-card">
+        <p>«${r.quote}»</p>
+        <div class="review-foot">
+          <div><strong>${r.name}</strong><span>${r.task || ''}</span></div>
+          ${r.link ? `<a href="${r.link}" target="_blank" rel="noopener noreferrer">${r.source || 'Отзыв'} →</a>` : `<span>${r.source || ''}</span>`}
+        </div>
+      </article>`
+    ).join('');
+  }
+
+  renderServices();
+  renderSummary();
+}
+
+// Form inputs update WhatsApp message live
+['#client-name', '#client-time', '#client-note'].forEach((id) => {
+  find(id)?.addEventListener('input', renderBookingChannels);
+});
+
+window.addEventListener('scroll', () => {
+  const dock = find('#mobile-dock');
+  const bookingEl = find('#booking');
+  if (!dock || !bookingEl) return;
+  const rect = bookingEl.getBoundingClientRect();
+  const inView = rect.top < window.innerHeight && rect.bottom > 0;
+  dock.hidden = !(selectedIds.size > 0 && !inView && window.innerWidth <= 960);
+}, { passive: true });
+
+// Sync edits from demo cabinet across tabs/history
+if (staticDemo) {
+  const sync = () => { cfg = demoProfile(); renderAll(); };
+  window.addEventListener('storage', sync);
+  window.addEventListener('pageshow', sync);
+}
+
+// Login dialog handlers
+const dialog = find('#login-dialog');
+document.querySelectorAll('[data-open-login]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    if (staticDemo || a.getAttribute('href') === '#login-dialog') {
+      e.preventDefault();
+      dialog?.showModal();
+    }
+  });
+});
+find('[data-close-login]')?.addEventListener('click', () => dialog?.close());
+
+initConfigurator();
+renderAll();
+
+});
+</script>
+</body>
+</html>
